@@ -1,5 +1,7 @@
 adds GTNH blocks as creative-mode only (for now) decoration
 
+version: 1.20.1 + forge
+
 features:
 - vajra for various shades of nitpickery (soon)
 - coil blocks can be activated via redstone
