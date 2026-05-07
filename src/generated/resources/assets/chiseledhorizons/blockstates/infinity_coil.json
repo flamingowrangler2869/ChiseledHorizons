@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "chiseledhorizons:block/infinity_coil"
+    },
+    "lit=true": {
+      "model": "chiseledhorizons:block/infinity_coil_on"
+    }
+  }
+}

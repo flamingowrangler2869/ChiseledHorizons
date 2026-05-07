@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "chiseledhorizons:block/redstone_test"
+    },
+    "lit=true": {
+      "model": "chiseledhorizons:block/redstone_test_on"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "chiseledhorizons:block/crude_time_dilation_field_generator"
+    }
+  }
+}

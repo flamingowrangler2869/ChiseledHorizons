@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "chiseledhorizons:block/hsss_coil"
+    },
+    "lit=true": {
+      "model": "chiseledhorizons:block/hsss_coil_on"
+    }
+  }
+}

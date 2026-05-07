@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "chiseledhorizons:block/hypogen_coil"
+    },
+    "lit=true": {
+      "model": "chiseledhorizons:block/hypogen_coil_on"
+    }
+  }
+}

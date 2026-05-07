@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "chiseledhorizons:block/tpv_alloy_coil"
+    },
+    "lit=true": {
+      "model": "chiseledhorizons:block/tpv_alloy_coil_on"
+    }
+  }
+}

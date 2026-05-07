@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "chiseledhorizons:block/trinium_coil"
+    },
+    "lit=true": {
+      "model": "chiseledhorizons:block/trinium_coil_on"
+    }
+  }
+}

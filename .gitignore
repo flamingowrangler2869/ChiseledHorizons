@@ -1,0 +1,6 @@
+.gradle
+.idea
+build
+index.html
+run/
+run-data/

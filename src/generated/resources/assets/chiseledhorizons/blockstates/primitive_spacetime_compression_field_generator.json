@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "chiseledhorizons:block/primitive_spacetime_compression_field_generator"
+    }
+  }
+}

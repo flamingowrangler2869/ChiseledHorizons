@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "chiseledhorizons:block/naquadah_coil"
+    },
+    "lit=true": {
+      "model": "chiseledhorizons:block/naquadah_coil_on"
+    }
+  }
+}

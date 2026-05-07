@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "chiseledhorizons:block/coils/fluxed_electrum_coil_on"
+  }
+}

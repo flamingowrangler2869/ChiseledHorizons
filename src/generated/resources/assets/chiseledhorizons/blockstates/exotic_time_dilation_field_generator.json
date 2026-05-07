@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "chiseledhorizons:block/exotic_time_dilation_field_generator"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "chiseledhorizons:block/force_field_glass_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "chiseledhorizons:block/force_field_glass"
+    },
+    "axis=z": {
+      "model": "chiseledhorizons:block/force_field_glass_horizontal",
+      "x": 90
+    }
+  }
+}

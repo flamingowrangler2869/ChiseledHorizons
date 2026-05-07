@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "chiseledhorizons:block/awakened_draconium_coil"
+    },
+    "lit=true": {
+      "model": "chiseledhorizons:block/awakened_draconium_coil_on"
+    }
+  }
+}

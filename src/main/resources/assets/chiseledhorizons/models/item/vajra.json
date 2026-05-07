@@ -1,0 +1,14 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "chiseledhorizons:item/vajra"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "chiseledhorizons:purple": 1
+      },
+      "model": "chiseledhorizons:item/vajra_purple"
+    }
+  ]
+}

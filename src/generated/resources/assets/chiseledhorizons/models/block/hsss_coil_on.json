@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "chiseledhorizons:block/coils/hsss_coil_on"
+  }
+}

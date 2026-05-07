@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "chiseledhorizons:block/nichrome_coil"
+    },
+    "lit=true": {
+      "model": "chiseledhorizons:block/nichrome_coil_on"
+    }
+  }
+}

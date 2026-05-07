@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "chiseledhorizons:block/kanthal_coil"
+    },
+    "lit=true": {
+      "model": "chiseledhorizons:block/kanthal_coil_on"
+    }
+  }
+}

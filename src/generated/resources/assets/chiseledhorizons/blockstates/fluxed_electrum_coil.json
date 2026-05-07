@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "chiseledhorizons:block/fluxed_electrum_coil"
+    },
+    "lit=true": {
+      "model": "chiseledhorizons:block/fluxed_electrum_coil_on"
+    }
+  }
+}
