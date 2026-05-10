@@ -1,8 +1,10 @@
 package net.flamingowrangler.chiseledhorizons.block;
 
 import net.flamingowrangler.chiseledhorizons.utils.CHUtils;
+import net.flamingowrangler.chiseledhorizons.utils.CHUtils.PooledTexture;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
@@ -18,11 +20,26 @@ import static net.flamingowrangler.chiseledhorizons.block.BlockBase.CHFlags.TRAN
 @SuppressWarnings("deprecation")
 public class BlockBase extends Block {
 
-    final EnumSet<CHFlags> flags;
+    private final EnumSet<CHFlags> flags;
+    private final PooledTexture pooledTexture;
+
 
     public BlockBase(CHFlags... flagsVA) {
+        this(null, flagsVA);
+    }
+
+    public BlockBase(PooledTexture pooledTexture, CHFlags... flagsVA) {
         super(CHUtils.makeProperties(flagsVA));
         this.flags = flagsVA.length > 0 ? EnumSet.copyOf(Arrays.stream(flagsVA).toList()) : EnumSet.noneOf(CHFlags.class);
+        this.pooledTexture = pooledTexture;
+    }
+
+    public boolean hasPooledTexture() {
+        return this.pooledTexture != null;
+    }
+
+    public ResourceLocation getPooledTexture() {
+        return this.pooledTexture.get();
     }
 
     // glass functions

@@ -46,7 +46,7 @@ public class ModBlockStateProvider extends BlockStateProvider {
             CHUtils.PooledTexture sharedTexture = ((BlockAxial) blockObj).sharedTexture;
             ResourceLocation side, end;
             if (sharedSide == null) {
-                side = block.getTexture();
+                side = block.getMainTexture();
                 end = block.getTextureWithExt("_end");
             } else {
                 end = switch (sharedSide) {
@@ -55,7 +55,7 @@ public class ModBlockStateProvider extends BlockStateProvider {
                         yield block.getTextureWithExt("_end");
                     }
                     case END -> {
-                        side = block.getTexture();
+                        side = block.getMainTexture();
                         yield sharedTexture.get();
                     }
                 };
@@ -71,7 +71,7 @@ public class ModBlockStateProvider extends BlockStateProvider {
                     .modelForState().modelFile(modelHorizontal).rotationX(90).rotationY(90).addModel();
             simpleBlockItem(blockObj, modelVertical);
         } else if (blockObj instanceof BlockToggled) {
-            ModelFile model = models().cubeAll(block.getName(), block.getTexture());
+            ModelFile model = models().cubeAll(block.getName(), block.getMainTexture());
             ModelFile modelOn  = models().cubeAll(block.getName()+"_on", block.getTextureWithExt("_on"));
             getVariantBuilder(blockObj)
                     .partialState().with(BlockToggled.LIT, false)
@@ -80,7 +80,7 @@ public class ModBlockStateProvider extends BlockStateProvider {
                     .modelForState().modelFile(modelOn).addModel();
             simpleBlockItem(blockObj, model);
         } else {
-            ModelFile model = models().cubeAll(block.getName(), block.getTexture()).renderType(renderType);
+            ModelFile model = models().cubeAll(block.getName(), block.getMainTexture()).renderType(renderType);
             simpleBlock(blockObj, model);
             simpleBlockItem(blockObj, model);
         }
